@@ -1,0 +1,155 @@
+[
+  {
+    "id": 1,
+    "titulo": "Desarrollo Full Stack",
+    "categoria": "desarrollo-web",
+    "categoriaNombre": "Desarrollo web",
+    "descripcion": "Aprende a crear aplicaciones web completas, del frontend al backend.",
+    "descripcionCompleta": "Construye una aplicación web paso a paso. Empieza por la interfaz con HTML, CSS y JavaScript, crea un servidor con Node.js y Express y conecta ambas partes mediante una API.",
+    "duracion": "40 horas",
+    "nivel": "Inicial",
+    "contenidos": [
+      "HTML semántico y estructura de la página",
+      "Diseño adaptable con CSS",
+      "JavaScript, eventos y manipulación del DOM",
+      "Servidor con Node.js y Express",
+      "Peticiones HTTP, API y fetch"
+    ]
+  },
+  {
+    "id": 2,
+    "titulo": "Data Analytics",
+    "categoria": "datos",
+    "categoriaNombre": "Datos y bases de datos",
+    "descripcion": "Prepara, analiza e interpreta datos con herramientas prácticas.",
+    "descripcionCompleta": "Trabaja con un conjunto de datos de ejemplo desde la limpieza inicial hasta la presentación de conclusiones. Practica cómo formular preguntas, elegir indicadores y explicar qué muestran los resultados.",
+    "duracion": "30 horas",
+    "nivel": "Inicial",
+    "contenidos": [
+      "Formulación de preguntas de análisis",
+      "Limpieza y transformación de datos",
+      "Análisis exploratorio con Excel y SQL",
+      "Selección de indicadores y gráficos",
+      "Comunicación de resultados"
+    ]
+  },
+  {
+    "id": 3,
+    "titulo": "Power BI",
+    "categoria": "datos",
+    "categoriaNombre": "Datos y bases de datos",
+    "descripcion": "Crea informes y cuadros de mando interactivos con tus datos.",
+    "descripcionCompleta": "Importa y transforma datos, relaciona tablas y crea un informe interactivo. Utiliza medidas básicas y filtros para que el informe permita responder preguntas sobre los datos.",
+    "duracion": "24 horas",
+    "nivel": "Inicial",
+    "contenidos": [
+      "Importación y limpieza con Power Query",
+      "Modelado de datos y relaciones",
+      "Medidas básicas con DAX",
+      "Gráficos, filtros y segmentadores",
+      "Diseño de un informe interactivo"
+    ]
+  },
+  {
+    "id": 4,
+    "titulo": "Excel",
+    "categoria": "datos",
+    "categoriaNombre": "Datos y bases de datos",
+    "descripcion": "Organiza y analiza datos con fórmulas, tablas y gráficos.",
+    "descripcionCompleta": "Convierte una hoja de datos de ejemplo en un resumen que se pueda actualizar. Practica con fórmulas, filtros y tablas dinámicas para comparar resultados y presentarlos con gráficos.",
+    "duracion": "20 horas",
+    "nivel": "Inicial",
+    "contenidos": [
+      "Organización de datos en tablas",
+      "Fórmulas, referencias y funciones",
+      "Ordenación y filtros",
+      "Tablas dinámicas",
+      "Gráficos para resumir resultados"
+    ]
+  },
+  {
+    "id": 5,
+    "titulo": "SQL y bases de datos",
+    "categoria": "datos",
+    "categoriaNombre": "Datos y bases de datos",
+    "descripcion": "Consulta, relaciona y gestiona datos en bases de datos relacionales.",
+    "descripcionCompleta": "Utiliza una base de datos de práctica para entender cómo se organizan los datos en tablas. Escribe consultas para filtrar registros, resumir resultados y combinar información de varias tablas.",
+    "duracion": "25 horas",
+    "nivel": "Inicial",
+    "contenidos": [
+      "Tablas, registros, claves y relaciones",
+      "Consultas con SELECT, WHERE y ORDER BY",
+      "Agregaciones con GROUP BY",
+      "Combinación de tablas con JOIN",
+      "Inserción y actualización de registros de práctica"
+    ]
+  },
+  {
+    "id": 6,
+    "titulo": "Automatización con Make",
+    "categoria": "automatizacion-ia",
+    "categoriaNombre": "Automatización e IA",
+    "descripcion": "Conecta aplicaciones y automatiza tareas repetitivas con flujos visuales.",
+    "descripcionCompleta": "Diseña un escenario en Make que recoja datos de prueba, los filtre y genere una salida. Revisa cada ejecución para saber qué datos pasan de un módulo a otro y localizar errores.",
+    "duracion": "20 horas",
+    "nivel": "Inicial",
+    "contenidos": [
+      "Escenarios, módulos y disparadores",
+      "Mapeo de datos entre módulos",
+      "Filtros y rutas dentro de un escenario",
+      "Pruebas con datos ficticios",
+      "Revisión del historial de ejecuciones"
+    ]
+  },
+  {
+    "id": 7,
+    "titulo": "Inteligencia artificial",
+    "categoria": "automatizacion-ia",
+    "categoriaNombre": "Automatización e IA",
+    "descripcion": "Explora cómo aplicar herramientas de IA a tareas cotidianas.",
+    "descripcionCompleta": "Prueba herramientas de IA generativa para resumir, clasificar y redactar contenido de ejemplo. Compara los resultados y practica cómo revisar una respuesta antes de incorporarla a tu trabajo.",
+    "duracion": "15 horas",
+    "nivel": "Inicial",
+    "contenidos": [
+      "Conceptos básicos de IA generativa",
+      "Casos de uso en tareas habituales",
+      "Prácticas con texto y datos ficticios",
+      "Revisión de resultados y detección de errores",
+      "Uso responsable de la información"
+    ]
+  },
+  {
+    "id": 8,
+    "titulo": "Ingeniería de prompts",
+    "categoria": "automatizacion-ia",
+    "categoriaNombre": "Automatización e IA",
+    "descripcion": "Redacta instrucciones claras y evalúa las respuestas de los modelos de IA.",
+    "descripcionCompleta": "Escribe distintas versiones de un prompt para resolver una misma tarea. Ajusta el contexto, los ejemplos y el formato de salida, y compara las respuestas con criterios definidos de antemano.",
+    "duracion": "12 horas",
+    "nivel": "Inicial",
+    "contenidos": [
+      "Objetivo, contexto e instrucciones",
+      "Uso de ejemplos en un prompt",
+      "Formatos de salida y restricciones",
+      "Comparación de respuestas",
+      "Mejora iterativa de instrucciones"
+    ]
+  },
+  {
+    "id": 9,
+    "titulo": "Soporte TIC e infraestructura digital",
+    "categoria": "sistemas-soporte",
+    "categoriaNombre": "Sistemas y soporte",
+    "descripcion": "Aprende a identificar y resolver incidencias habituales en equipos y sistemas.",
+    "descripcionCompleta": "Practica la puesta en marcha de equipos y el diagnóstico de incidencias comunes. Sigue un proceso para recoger síntomas, comprobar posibles causas y documentar la solución.",
+    "duracion": "30 horas",
+    "nivel": "Inicial",
+    "contenidos": [
+      "Componentes de un equipo y periféricos",
+      "Instalación y configuración básica de sistemas",
+      "Fundamentos de redes y conectividad",
+      "Diagnóstico de problemas de hardware y software",
+      "Registro y documentación de incidencias"
+    ]
+  }
+]

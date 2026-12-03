@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Borja Martín — Formación Digital</title>
+  <meta
+    name="description"
+    content="Formación práctica en desarrollo web, análisis de datos, automatización, inteligencia artificial y soporte TIC."
+  >
+
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="enlace-salto" href="#contenido-principal">
+    Saltar al contenido principal
+  </a>
+
+  <header class="cabecera" id="cabecera">
+    <div class="contenedor cabecera__contenido">
+      <a class="marca" href="#inicio">
+        <strong class="marca__nombre">Borja Martín</strong>
+        <span class="marca__actividad">Formación Digital</span>
+      </a>
+
+      <button
+        class="boton-menu"
+        id="boton-menu"
+        type="button"
+        aria-controls="navegacion-principal"
+        aria-expanded="false"
+        hidden
+      >
+        <svg width="24" height="24" viewBox="0 0 24 24"
+             fill="none" stroke="currentColor" stroke-width="2"
+             stroke-linecap="round" aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+        Menú
+      </button>
+
+      <nav class="navegacion" id="navegacion-principal" aria-label="Principal">
+        <ul class="navegacion__lista">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#formaciones">Formaciones</a></li>
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal" tabindex="-1">
+    <section class="inicio" id="inicio" aria-labelledby="titulo-inicio">
+      <div class="contenedor inicio__contenido">
+        <div class="inicio__texto">
+          <h1 id="titulo-inicio">Formación práctica en tecnología</h1>
+          <p>
+            Explora formaciones en desarrollo web, análisis de datos,
+            automatización y soporte TIC.
+          </p>
+          <a class="boton boton--principal" href="#formaciones">
+            Explorar formaciones
+          </a>
+        </div>
+
+        <img
+          class="inicio__foto"
+          src="./assets/FotoPrincipal.png"
+          alt="Portátil con código y gráficos sobre un escritorio con una planta, una taza de café y un cuaderno."
+        >
+      </div>
+    </section>
+
+    <section class="formaciones" id="formaciones" aria-labelledby="titulo-formaciones">
+      <div class="contenedor">
+        <h2 id="titulo-formaciones">Formaciones</h2>
+
+        <div class="filtros">
+          <div class="campo filtros__busqueda">
+            <label for="buscar-formacion">Buscar formación</label>
+            <input
+              id="buscar-formacion"
+              name="busqueda"
+              type="search"
+              placeholder="Ej. Excel o SQL"
+            >
+          </div>
+
+          <div class="campo filtros__categoria">
+            <label for="filtrar-categoria">Categoría</label>
+            <select id="filtrar-categoria" name="categoria">
+              <option value="">Todas las categorías</option>
+              <option value="desarrollo-web">Desarrollo web</option>
+              <option value="datos">Datos y bases de datos</option>
+              <option value="automatizacion-ia">Automatización e IA</option>
+              <option value="sistemas-soporte">Sistemas y soporte</option>
+            </select>
+          </div>
+        </div>
+
+        <p class="estado-catalogo" id="estado-catalogo" role="status"></p>
+
+        <!-- JavaScript añadirá aquí las tarjetas recibidas desde la API. -->
+        <div class="catalogo" id="catalogo-formaciones"></div>
+      </div>
+    </section>
+
+    <section class="metodologia" id="sobre-mi" aria-labelledby="titulo-metodologia">
+      <div class="contenedor">
+        <h2 id="titulo-metodologia">Mi metodología docente</h2>
+        <p>
+          Aprendizaje práctico, ejercicios guiados y proyectos que conectan
+          la teoría con situaciones reales.
+        </p>
+      </div>
+    </section>
+
+    <section class="contacto" id="contacto" aria-labelledby="titulo-contacto">
+      <div class="contenedor contacto__contenido">
+        <div class="contacto__texto">
+          <p class="contacto__etiqueta">Contacto</p>
+          <h2 id="titulo-contacto">Solicita información</h2>
+          <p id="aviso-demostracion">
+            Este formulario es una demostración. Utiliza únicamente datos
+            ficticios, también en el mensaje. La solicitud se simulará sin
+            guardar datos ni enviar correos.
+          </p>
+        </div>
+
+        <form
+          class="formulario-contacto"
+          id="formulario-contacto"
+          aria-describedby="aviso-demostracion"
+        >
+          <div class="campo">
+            <label for="nombre-ficticio">Nombre ficticio</label>
+            <input
+              id="nombre-ficticio"
+              name="nombre"
+              type="text"
+              placeholder="Ej. Alex Ejemplo"
+              autocomplete="off"
+              required
+            >
+          </div>
+
+          <div class="campo">
+            <label for="correo-ficticio">Correo ficticio</label>
+            <input
+              id="correo-ficticio"
+              name="correo"
+              type="email"
+              placeholder="Ej. alex@example.com"
+              autocomplete="off"
+              required
+            >
+          </div>
+
+          <div class="campo">
+            <label for="formacion-interes">Formación</label>
+            <select id="formacion-interes" name="formacion" required disabled>
+              <option value="">Selecciona una formación</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="mensaje-ficticio">Mensaje</label>
+            <textarea
+              id="mensaje-ficticio"
+              name="mensaje"
+              rows="4"
+              placeholder="Escribe una consulta de ejemplo"
+              required
+            ></textarea>
+          </div>
+
+          <button class="boton boton--simulacion" type="submit" disabled>
+            Simular solicitud
+          </button>
+
+          <p class="estado-formulario" id="estado-formulario" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="modal-formacion" id="modal-formacion" aria-labelledby="titulo-modal">
+    <div class="modal-formacion__cabecera">
+      <h2 id="titulo-modal">Detalles de la formación</h2>
+      <form method="dialog">
+        <button class="modal-formacion__cerrar" type="submit">Cerrar</button>
+      </form>
+    </div>
+
+    <div class="modal-formacion__contenido" id="contenido-modal"></div>
+  </dialog>
+
+  <footer class="pie-pagina">
+    <div class="contenedor pie-pagina__contenido">
+      <p>Borja Martín — Formación Digital</p>
+      <a href="#cabecera">Volver al inicio <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
